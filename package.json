@@ -1,0 +1,23 @@
+{
+  "name": "multiformat-lsp",
+  "version": "1.0.0",
+  "description": "Multi-format LSP launcher: JSON/YAML/TOML/MD/HTML/CSS language servers, one bun binary",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "vscode-langservers-extracted": "^4.10.0",
+    "yaml-language-server": "^2.0.0",
+    "tombi": "^1.9.9"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "bun-types": "latest"
+  },
+  "private": true,
+  "packageManager": "bun@1.4.4"
+}

@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "generated": "2026-11-03T21:30:00.000Z",
+  "product": {
+    "name": "multiformat-lsp",
+    "description": "Multi-format LSP launcher: JSON/YAML/TOML/MD/HTML/CSS language servers, one bun binary",
+    "repo": "https://github.com/toxicwind/multiformat-lsp.git",
+    "branch": "main",
+    "tags": ["lsp", "json", "yaml", "toml", "markdown", "html", "css"]
+  },
+  "pen": "geode",
+  "theme": "inference plane",
+  "binaries": [
+    {
+      "name": "multiformat-lsp",
+      "source": "/home/toxic/pens/geode/products/multiformat-lsp/src/index.ts",
+      "target": "/home/toxic/.local/bin/multiformat-lsp",
+      "description": "Multi-format LSP stdio launcher"
+    }
+  ],
+  "pitchfork": {
+    "daemonName": null,
+    "run": "exec /home/toxic/.local/bin/multiformat-lsp",
+    "auto": [],
+    "retry": false,
+    "port": null,
+    "health": { "endpoint": "none", "interval": "0s", "timeout": "0s", "retries": 0 },
+    "depends": [],
+    "dir": "/home/toxic/pens/geode/products/multiformat-lsp",
+    "mise": false,
+    "env": {}
+  },
+  "health": { "endpoint": "none", "interval": "0s", "timeout": "0s", "retries": 0 },
+  "ports": [],
+  "secrets": [],
+  "build": {
+    "command": "bun install",
+    "testCommand": "bun test",
+    "lintCommand": "echo 'no lint'",
+    "outputDir": "node_modules"
+  },
+  "repo": { "owner": "toxicwind", "name": "multiformat-lsp", "defaultBranch": "main", "private": false },
+  "blackbird": { "enabled": true, "engine": "blackbird", "fallback": "degraded" },
+  "freeinference": { "enabled": false, "coordinator": "http://127.0.0.1:25250", "models": [] },
+  "binVerify": { "expectedLinks": ["multiformat-lsp"], "allowMissing": [] }
+}
