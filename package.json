@@ -1,5 +1,5 @@
 {
-  "name": "multiformat-lsp",
+  "name": "@geode/multiformat-lsp",
   "version": "1.0.0",
   "description": "Multi-format LSP launcher: JSON/YAML/TOML/MD/HTML/CSS language servers, one bun binary",
   "type": "module",
